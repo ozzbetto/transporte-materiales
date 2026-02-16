@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/rl_main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+    <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+        <RelativeLayout
+                android:id="@+id/rl_toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/default_margin_56_dp"
+                android:background="@color/colorPrimaryDark"
+                android:layout_marginBottom="@dimen/default_margin_12_dp">
+
+            <TextView
+                    android:id="@+id/tv_sync"
+                    android:layout_width="@dimen/default_margin_24_dp"
+                    android:layout_height="@dimen/default_margin_24_dp"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="@dimen/default_margin_12_dp"
+                    android:background="@drawable/ic_sync_white" />
+
+            <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_centerVertical="true"
+                    android:orientation="vertical">
+
+                <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@color/colorPrimaryDark"
+                        android:text="@string/app_name"
+                        android:textAlignment="center"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/material_text_headline"
+                        android:textStyle="bold"/>
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+        <include
+                android:id="@+id/login_sync"
+                layout="@layout/view_dropdown_sync_list_logged"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/rl_toolbar"
+                android:layout_marginTop="-20dp"
+                android:layout_marginRight="@dimen/default_margin_12_dp"
+                android:layout_alignParentRight="true"
+                android:visibility="gone"/>
+
+        <android.support.v7.widget.RecyclerView
+                android:id="@+id/recyclerView"
+                android:layout_below="@id/rl_toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center">
+
+        </android.support.v7.widget.RecyclerView>
+
+        <TextView
+                android:id="@+id/tv_logged_user"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_marginLeft="@dimen/default_margin_12_dp"
+                android:layout_marginBottom="@dimen/default_margin_12_dp"
+                android:text="Usuario: "/>
+
+    </RelativeLayout>
+
+    <RelativeLayout
+            android:id="@+id/rl_curtain"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="@color/black_transparent"
+            android:clickable="true"
+            android:focusable="false"
+            android:focusableInTouchMode="false"
+            android:layout_alignParentTop="true"
+            android:visibility="gone">
+
+        <ImageView
+                android:id="@+id/image_rotate"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:layout_centerHorizontal="true"
+                android:layout_centerVertical="true"
+                android:src="@drawable/ic_truck_load"/>
+
+    </RelativeLayout>
+
+</RelativeLayout>

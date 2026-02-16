@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Transporte de Materiales</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="preference_file_key">Acarr30Su3l0</string>
+    <string name="preference_file_key_appData">Acarr30Su3l02020</string>
+    <string name="preference_file_key_config_data">Acarr30Su3l02020</string>
+
+    <string name="toolbar_scanner_title">Escanear QR</string>
+
+    <string name="dialog_error_title">Error</string>
+    <string name="dialog_error_message">No es un codigo QR válido</string>
+    <string name="dialog_error_button">Reintentar</string>
+    <string name="dialog_success_title">Escaneo exitoso</string>
+    <string name="dialog_success_message">¡Escaneo QR exitoso!</string>
+    <string name="dialog_success_button">OK</string>
+
+    <string name="scanner_activity">ZBar Scanner - Full Activity</string>
+    <string name="scanner_fragment_activity">ZBar Scanner - Full Fragment Activity</string>
+    <string name="simple_scanner_activity">ZBar Scanner - Simple Activity</string>
+    <string name="simple_scanner_fragment_activity">ZBar Scanner - Simple Fragment Activity</string>
+    <string name="simple_activity_sample">Simple Activity Sample</string>
+    <string name="simple_fragment_sample">Simple Fragment Sample</string>
+    <string name="activity_sample">Full Activity Sample</string>
+    <string name="fragment_sample">Full Fragment Sample</string>
+    <string name="toggle_flash">Flash</string>
+    <string name="flash_on">Flash [ON]</string>
+    <string name="flash_off">Flash [OFF]</string>
+    <string name="auto_focus_on">Auto Focus [ON]</string>
+    <string name="auto_focus_off">Auto Focus [OFF]</string>
+    <string name="formats">Formats</string>
+    <string name="choose_formats">Choose Formats</string>
+    <string name="select_camera">Select a Camera</string>
+    <string name="ok_button">OK</string>
+    <string name="cancel_button">Cancel</string>
+
+    <!-- Textos fijos para items de sincronizacion NO CAMBIAR-->
+    <string name="sync_item_usuarios">Usuarios</string>
+    <string name="sync_item_zonas">Zonas</string>
+    <string name="sync_item_equipos">Equipos</string>
+    <string name="sync_item_item_obra">Items de Obra</string>
+    <string name="sync_item_viajes">Viajes</string>
+    <string name="sync_section_login">login</string>
+    <string name="sync_section_home">home</string>
+
+    <string name="date_format">dd/mm/yyyy</string>
+    <string name="time_format">hh:mm:ss</string>
+    <string name="ubicacion_error">¡Ha ocurrido un error al obtener la ubicación del dispositivo! \nCompruebe si la
+        misma
+        se encuentra activada e intente nuevamente.
+    </string>
+</resources>

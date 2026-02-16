@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.v7.widget.CardView
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/card_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+    <LinearLayout
+            android:id="@+id/ll_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+        <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/default_margin_12_dp">
+
+            <ImageView
+                    android:id="@+id/item_type_icon"
+                    android:layout_width="@dimen/default_margin_24_dp"
+                    android:layout_height="@dimen/default_margin_24_dp"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/ic_truck_load"/>
+
+            <ImageView
+                    android:id="@+id/sync_success"
+                    android:layout_width="@dimen/default_margin_24_dp"
+                    android:layout_height="@dimen/default_margin_24_dp"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/ic_check"/>
+
+            <LinearLayout
+                    android:id="@+id/ll_info1"
+                    android:layout_toRightOf="@id/item_type_icon"
+                    android:layout_marginLeft="@dimen/default_margin_8_dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+
+                <LinearLayout
+                        android:layout_toRightOf="@id/item_type_icon"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                    <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="ID:"
+                            android:textStyle="bold"/>
+
+                    <TextView
+                            android:id="@+id/tv_id_viaje"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/default_margin_8_dp"
+                            android:maxLength="15"
+                            android:textSize="@dimen/material_text_small"
+                            android:text="12345"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                        android:layout_toRightOf="@id/item_type_icon"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                    <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/default_margin_16_dp"
+                            android:text="Fecha:"
+                            android:textStyle="bold"/>
+
+                    <TextView
+                            android:id="@+id/tv_fecha_hora"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/default_margin_8_dp"
+                            android:textSize="@dimen/material_text_small"
+                            android:text="10/10/2018 14:55:50"/>
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                    android:id="@+id/ll_info2"
+                    android:layout_below="@id/ll_info1"
+                    android:layout_toRightOf="@id/item_type_icon"
+                    android:layout_marginLeft="@dimen/default_margin_8_dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+
+                <LinearLayout
+                        android:layout_toRightOf="@id/item_type_icon"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                    <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Zona:"
+                            android:textStyle="bold"/>
+
+                    <TextView
+                            android:id="@+id/tv_zona"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/default_margin_8_dp"
+                            android:textSize="@dimen/material_text_small"
+                            android:text="Zona 1"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                        android:layout_marginLeft="@dimen/default_margin_12_dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                    <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Sync #:"
+                            android:textStyle="bold"/>
+
+                    <TextView
+                            android:id="@+id/tv_sync_id"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="@dimen/default_margin_8_dp"
+                            android:textSize="@dimen/material_text_small"
+                            android:text="12345"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                    android:id="@+id/ll_info3"
+                    android:layout_below="@id/ll_info2"
+                    android:layout_toRightOf="@id/item_type_icon"
+                    android:layout_marginLeft="@dimen/default_margin_8_dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Equipo:"
+                        android:textStyle="bold"/>
+
+                <TextView
+                        android:id="@+id/tv_equipo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="@dimen/default_margin_8_dp"
+                        android:textSize="@dimen/material_text_small"
+                        android:lines="1"
+                        android:text="Equipo 1"/>
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+        <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/size_1dp"
+                android:background="@android:color/darker_gray"
+                android:layout_marginLeft="4dp"
+                android:layout_marginRight="4dp"/>
+
+    </LinearLayout>
+
+</android.support.v7.widget.CardView>

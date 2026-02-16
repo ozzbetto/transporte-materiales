@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/background_splash"
+        tools:context=".Prestamo.SplashActivity">
+
+        <RelativeLayout
+                android:layout_centerHorizontal="true"
+                android:layout_centerVertical="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/default_margin_8_dp"
+                android:background="@drawable/background_truck_splash">
+
+            <ImageView
+                    android:layout_width="@dimen/default_margin_56_dp"
+                    android:layout_height="@dimen/default_margin_56_dp"
+                    android:src="@drawable/ic_truck_load"/>
+
+        </RelativeLayout>
+
+</RelativeLayout>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/relative_layout_tooltip_wrapper"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    tools:ignore="UselessParent">
+
+  <LinearLayout
+      android:id="@+id/linear_layout_tooltip"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginLeft="40dp"
+      android:layout_marginRight="40dp"
+      android:orientation="vertical"
+      android:layout_centerHorizontal="true">
+
+    <View
+        android:id="@+id/text_tooltip_arrow_indicator"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:layout_gravity="end"
+        android:background="@drawable/background_redesign_tooltip_arrow"
+        android:rotation="0" />
+
+    <TextView
+        android:id="@+id/text_tooltip_description"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/background_redesign_tooltip"
+        android:paddingBottom="11dp"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:paddingTop="9dp"
+        android:layout_marginTop="-2dp"
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        tools:text="Lorem ipsum Lorem" />
+
+
+  </LinearLayout>
+
+</RelativeLayout>

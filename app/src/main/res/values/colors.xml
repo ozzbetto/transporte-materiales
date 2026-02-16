@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="colorPrimary">#FF9800</color>
+    <color name="colorPrimaryDark">#F57C00</color>
+    <color name="colorAccent">#FF5722</color>
+
+    <color name="black_transparent">#66000000</color>
+
+    <color name="white">#FFF</color>
+    <color name="gray_disabled">#D2D2D2</color>
+
+    <color name="sand">#ffaa00</color>
+
+    <color name="actionbar_opacity">#33000000</color>
+    <color name="warning">#DD1717</color>
+</resources>

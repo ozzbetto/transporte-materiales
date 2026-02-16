@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          package="com.app.miguel.prestamodesuelo">
+
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+
+    <application
+            android:allowBackup="true"
+            android:icon="@drawable/ic_app_icon"
+            android:label="@string/app_name"
+            android:roundIcon="@drawable/ic_app_icon"
+            android:supportsRtl="true"
+            android:hardwareAccelerated="false"
+            android:largeHeap="true"
+            android:theme="@style/AppTheme">
+        <activity android:name=".Prestamo.SplashActivity"
+                  android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity
+                android:name=".LoginActivity"
+                android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity
+                android:name=".HomeActivity"
+                android:screenOrientation="portrait"/>
+        <activity
+                android:name=".BaseActivity"
+                android:windowSoftInputMode="adjustPan"
+                android:screenOrientation="portrait">
+        </activity>
+        <activity
+                android:name=".QRScannerActivity"
+                android:screenOrientation="portrait">
+        </activity>
+        <activity
+                android:name=".ConfigurationActivity"
+                android:screenOrientation="portrait">
+        </activity>
+        <activity
+                android:name=".Persistencia.Reportes.ReportsActivity"
+                android:screenOrientation="portrait">
+        </activity>
+
+        <service
+                android:name=".SyncService"
+                android:permission="android.permission.BIND_JOB_SERVICE"
+                android:exported="true"
+                android:enabled="true"/>
+    </application>
+
+</manifest>

@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".Recepcion.RecepcionSummaryFragment">
+    <RelativeLayout
+            android:id="@+id/rl_toolbar"
+            android:layout_alignParentTop="true"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/default_margin_56_dp"
+            android:background="@color/colorPrimaryDark"
+            android:layout_marginBottom="@dimen/default_margin_12_dp">
+
+        <TextView
+                android:id="@+id/back_button"
+                android:layout_width="@dimen/default_margin_24_dp"
+                android:layout_height="@dimen/default_margin_24_dp"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/default_margin_12_dp"
+                android:background="@drawable/ic_arrow_back_24dp"/>
+
+        <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_centerVertical="true"
+                android:orientation="vertical">
+
+            <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/colorPrimaryDark"
+                    android:text="Datos Ingresados"
+                    android:textAlignment="center"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/material_text_headline"
+                    android:textStyle="bold"/>
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+    <LinearLayout
+            android:id="@+id/ll_session_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/rl_toolbar"
+            android:orientation="horizontal"
+            android:layout_marginLeft="@dimen/default_margin_10_dp"
+            android:layout_marginBottom="@dimen/default_margin_16_dp">
+
+        <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:text="Usuario:"/>
+
+        <TextView
+                android:id="@+id/tv_logged_user"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/default_margin_5_dp"
+                android:text="admin"/>
+
+        <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/default_margin_10_dp"
+                android:textStyle="bold"
+                android:text="Fecha:"/>
+
+        <TextView
+                android:id="@+id/tv_date"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/default_margin_5_dp"
+                android:text="11-12-2019"/>
+
+    </LinearLayout>
+    <LinearLayout
+            android:id="@+id/ll_truck_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/rl_toolbar"
+            android:layout_marginTop="@dimen/default_margin_20_dp"
+            android:orientation="vertical">
+
+        <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:textStyle="bold"
+                android:text="Equipo"
+                android:textSize="@dimen/material_text_title"
+                android:layout_marginBottom="@dimen/default_margin_10_dp"/>
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+            <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:orientation="vertical">
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Identificador:"
+                        android:textSize="@dimen/material_text_body1"
+                        android:textStyle="bold"/>
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Proveedor:"
+                        android:layout_marginTop="5dp"
+                        android:textSize="@dimen/material_text_body1"
+                        android:textStyle="bold"/>
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="Chofer:"
+                        android:textSize="@dimen/material_text_body1"
+                        android:textStyle="bold"/>
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="Capacidad:"
+                        android:textSize="@dimen/material_text_body1"
+                        android:textStyle="bold"/>
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="Chapa:"
+                        android:textSize="@dimen/material_text_body1"
+                        android:textStyle="bold"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:orientation="vertical">
+
+                <TextView
+                        android:id="@+id/tv_identificador"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Identificador"
+                        android:textSize="@dimen/material_text_body1"/>
+
+                <TextView
+                        android:id="@+id/tv_proveedor"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="Proveedor"
+                        android:textSize="@dimen/material_text_body1"/>
+
+                <TextView
+                        android:id="@+id/tv_chofer"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="Chofer"
+                        android:textSize="@dimen/material_text_body1"/>
+
+                <TextView
+                        android:id="@+id/tv_capacidad"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="Capacidad"
+                        android:textSize="@dimen/material_text_body1"/>
+
+                <TextView
+                        android:id="@+id/tv_chapa"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="Chapa"
+                        android:textSize="@dimen/material_text_body1"/>
+
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+            android:layout_below="@id/ll_truck_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/default_margin_20_dp"
+            android:orientation="vertical">
+
+        <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:textStyle="bold"
+                android:text="Progresiva e Item de Obra"
+                android:textSize="@dimen/material_text_title"
+                android:layout_marginBottom="@dimen/default_margin_10_dp"/>
+
+        <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/default_margin_20_dp"
+                android:orientation="horizontal">
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/material_text_title"
+                    android:text="Tipo Recepción:"/>
+
+            <TextView
+                    android:id="@+id/tv_tipo_recepcion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/material_text_title"
+                    android:layout_marginLeft="@dimen/default_margin_16_dp"
+                    android:text="Pista"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+                android:id="@+id/ll_prog_carga"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/default_margin_20_dp"
+                android:orientation="vertical">
+
+            <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/default_margin_10_dp"
+                    android:orientation="horizontal">
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textStyle="bold"
+                        android:textSize="@dimen/material_text_title"
+                        android:text="Progresiva Carga:"/>
+
+                <TextView
+                        android:id="@+id/tv_progresiva_carga"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="@dimen/material_text_title"
+                        android:layout_marginLeft="@dimen/default_margin_16_dp"
+                        android:text="Progresiva"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/default_margin_10_dp"
+                android:layout_marginLeft="@dimen/default_margin_20_dp"
+                android:orientation="horizontal">
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/material_text_title"
+                    android:text="Progresiva Recepción:"/>
+
+            <TextView
+                    android:id="@+id/tv_progresiva"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/material_text_title"
+                    android:layout_marginLeft="@dimen/default_margin_16_dp"
+                    android:text="Progresiva"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/default_margin_20_dp"
+                android:layout_marginTop="@dimen/default_margin_10_dp"
+                android:orientation="horizontal">
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/material_text_title"
+                    android:text="Item de Obra:"/>
+
+            <TextView
+                    android:id="@+id/tv_item_obra"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="@dimen/material_text_title"
+                    android:layout_marginLeft="@dimen/default_margin_16_dp"
+                    android:text="Item 1"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+                android:id="@+id/ll_recepcion_image"
+                android:layout_below="@id/ll_zona"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/default_margin_20_dp"
+                android:layout_marginBottom="@dimen/default_margin_10_dp"
+                android:orientation="vertical">
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:textStyle="bold"
+                    android:text="Imagen"
+                    android:textSize="@dimen/material_text_title"
+                    android:layout_marginBottom="@dimen/default_margin_10_dp"/>
+
+            <ImageView
+                    android:id="@+id/cameraImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:src="@drawable/ic_image"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginLeft="@dimen/default_margin_24_dp"
+            android:layout_marginRight="@dimen/default_margin_24_dp"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="@dimen/default_margin_8_dp">
+
+        <Button android:id="@+id/btn_save"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/button_rounded"
+                android:textColor="@color/white"
+                android:drawableRight="@drawable/ic_save"
+                android:text="Guardar"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

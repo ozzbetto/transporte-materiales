@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.v7.widget.CardView
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/card_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+    <LinearLayout
+            android:id="@+id/ll_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:orientation="vertical">
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/default_margin_8_dp"
+                android:orientation="horizontal">
+
+            <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:orientation="vertical">
+
+                <TextView
+                        android:id="@+id/tv_identificador_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Codigo:"
+                        android:textSize="@dimen/material_text_caption"
+                        android:textStyle="bold"/>
+
+                <TextView
+                        android:id="@+id/tv_nombre_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Nombre:"
+                        android:layout_marginTop="2dp"
+                        android:textSize="@dimen/material_text_caption"
+                        android:textStyle="bold"/>
+
+                <TextView
+                        android:id="@+id/tv_proveedor_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Proveedor:"
+                        android:layout_marginTop="2dp"
+                        android:textSize="@dimen/material_text_caption"
+                        android:textStyle="bold"/>
+
+                <TextView
+                        android:id="@+id/tv_chofer_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Chofer:"
+                        android:textSize="@dimen/material_text_caption"
+                        android:textStyle="bold"/>
+
+                <TextView
+                        android:id="@+id/tv_capacidad_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Capacidad:"
+                        android:visibility="gone"
+                        android:textSize="@dimen/material_text_caption"
+                        android:textStyle="bold"/>
+
+                <TextView
+                        android:id="@+id/tv_chapa_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Chapa:"
+                        android:textSize="@dimen/material_text_caption"
+                        android:textStyle="bold"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:orientation="vertical">
+
+                <TextView
+                        android:id="@+id/tv_identificador"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Identificador"
+                        android:textSize="@dimen/material_text_caption"/>
+
+                <TextView
+                        android:id="@+id/tv_nombre"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Nombre"
+                        android:textSize="@dimen/material_text_caption"/>
+
+                <TextView
+                        android:id="@+id/tv_proveedor"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Proveedor"
+                        android:textSize="@dimen/material_text_caption"/>
+
+                <TextView
+                        android:id="@+id/tv_chofer"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Chofer"
+                        android:textSize="@dimen/material_text_caption"/>
+
+                <TextView
+                        android:id="@+id/tv_capacidad"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Capacidad"
+                        android:visibility="gone"
+                        android:textSize="@dimen/material_text_caption"/>
+
+                <TextView
+                        android:id="@+id/tv_chapa"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Chapa"
+                        android:textSize="@dimen/material_text_caption"/>
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/size_1dp"
+                android:background="@android:color/darker_gray"
+                android:layout_marginLeft="4dp"
+                android:layout_marginRight="4dp"/>
+
+    </LinearLayout>
+
+</android.support.v7.widget.CardView>

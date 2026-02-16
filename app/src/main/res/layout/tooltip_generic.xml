@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <TextView
+        android:id="@+id/activity_main_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="45dp"
+        android:text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque dictum suscipit tempus."
+        android:textColor="@color/colorPrimary" />
+
+    <com.spyhunter99.supertooltips.ToolTipRelativeLayout
+            android:id="@+id/tooltip_rl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+
+</RelativeLayout>
